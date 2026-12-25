@@ -1,22 +1,33 @@
-<!doctype html>
-<html lang="pt">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FLORADA</title>
-<meta name="description" content="FLORADA — página inicial provisória.">
-<style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 20% 15%,#ffe3ec,transparent 35%),radial-gradient(circle at 85% 80%,#d8f3dc,transparent 40%),#fffaf3;color:#23402f;font-family:Georgia,serif;text-align:center;padding:2rem}
-main{max-width:44rem}.flor{font-size:3.5rem}h1{font-size:clamp(3rem,12vw,7rem);letter-spacing:.18em;margin:.2em 0;font-weight:400}p{font-family:system-ui,sans-serif;font-size:1.15rem;line-height:1.6;color:#4a6353}.linha{width:5rem;height:2px;background:#d96c85;margin:2rem auto}
-</style>
-</head>
-<body>
-<main>
-<div class="flor" aria-hidden="true">🌸</div>
-<h1>FLORADA</h1>
-<div class="linha"></div>
-<p>Em breve, uma nova florada.</p>
-<p>Página inicial provisória.</p>
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FLORADA — Confeitaria de Bolos de Casamento</title><meta name="description" content="Bolos personalizados refinados para casamentos e celebrações. Preços em MT."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=florada6"></head><body>
+<header id="topo"><button id="burger" aria-label="Abrir menu"><span class="flor"><i></i><i></i><i></i><i></i><b></b></span><span class="menu-txt">Menu</span></button></header>
+<nav id="menu"><button class="fechar" onclick="fecharMenu()">✕</button><small>FLORADA · CONFEITARIA</small><a href="#bolos">01 Bolos</a><a href="#servicos">02 Serviços</a><a href="#pacotes">03 Pacotes</a><a href="#processo">04 Processo</a><a href="#" onclick="abrirConta();return false">05 Conta</a><a href="#" onclick="abrirChat();return false">06 Chat</a><img src="https://images.pexels.com/photos/28259731/pexels-photo-28259731.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bolo de casamento com flores"></nav>
+<div id="progresso"></div><main id="inicio">
+<section class="hero"><video class="hero-video" autoplay muted loop playsinline preload="auto" poster="https://images.pexels.com/photos/33892265/pexels-photo-33892265.jpeg?auto=compress&cs=tinysrgb&w=1000" src="https://videos.pexels.com/video-files/5698562/5698562-hd_1920_1080_25fps.mp4"></video><div class="hero-veu"></div><div class="petalas" aria-hidden="true"></div><div class="hero-centro"><h1 class="hero-logo" aria-label="FLORADA"><span>F</span><span>L</span><span>O</span><span>R</span><span>A</span><span>D</span><span>A</span></h1><a class="btn branco hero-btn" href="#bolos">Ver bolos</a></div><div class="desce"><i></i></div></section>
+<section class="tira" aria-hidden="true"><div class="tira-track"><img src="https://images.pexels.com/photos/29501836/pexels-photo-29501836.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/29098349/pexels-photo-29098349.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/27022892/pexels-photo-27022892.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/14187987/pexels-photo-14187987.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/10570214/pexels-photo-10570214.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/33892265/pexels-photo-33892265.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/5157259/pexels-photo-5157259.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/29501836/pexels-photo-29501836.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/29098349/pexels-photo-29098349.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/27022892/pexels-photo-27022892.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/14187987/pexels-photo-14187987.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/10570214/pexels-photo-10570214.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/33892265/pexels-photo-33892265.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""><img src="https://images.pexels.com/photos/5157259/pexels-photo-5157259.jpeg?auto=compress&cs=tinysrgb&w=1000" alt=""></div></section>
+
+<section class="intro reveal"><h2>Feito para momentos inesquecíveis.</h2></section>
+<section id="servicos" class="servicos">
+<article class="reveal"><span>01</span><h3>Design à medida</h3><p>Um bolo desenhado para a sua celebração.</p></article>
+<article class="reveal"><span>02</span><h3>Degustação e sabores</h3><p>Caixas de degustação para escolher com confiança.</p></article>
+<article class="reveal"><span>03</span><h3>Entrega e montagem</h3><p>Entrega e montagem no local, pronta a fotografar.</p></article>
+</section>
+<section class="editorial"><img class="reveal" src="https://images.pexels.com/photos/14187987/pexels-photo-14187987.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bolo de casamento elegante"><div class="reveal"><p class="eyebrow">Alta confeitaria</p><h2>Flores de açúcar,<br><em>feitas à mão.</em></h2><a class="btn" href="#pacotes">Ver pacotes</a></div></section>
+<section id="bolos" class="loja"><p class="eyebrow reveal">A coleção</p><h2 class="reveal">Bolos em destaque</h2><div class="filtros" id="filtros"></div><div class="grid" id="grid"></div></section>
+<section id="pacotes" class="pacotes"><p class="eyebrow reveal">Pacotes flexíveis</p><h2 class="reveal">Para cada celebração</h2><div class="packs">
+<article class="reveal"><h3>Clássico</h3><p>Perfeito para casamentos íntimos e designs intemporais com acabamento refinado.</p><b>desde 8.999 MT</b><button class="btn claro" onclick="escolherPacote('Clássico',8999)">Escolher</button></article>
+<article class="destaque reveal"><small>Mais pedido</small><h3>Assinatura</h3><p>Estilo personalizado, degustação e coordenação completa da entrega.</p><b>desde 14.999 MT</b><button class="btn" onclick="escolherPacote('Assinatura',14999)">Escolher</button></article>
+<article class="reveal"><h3>À Medida</h3><p>Design totalmente personalizado, acabamentos premium e montagem no local.</p><b>desde 22.999 MT</b><button class="btn claro" onclick="escolherPacote('À Medida',22999)">Escolher</button></article>
+</div></section>
+<section id="processo" class="processo"><div class="reveal"><p class="eyebrow">O processo</p><h2>Simples e sem erros, do primeiro contacto à entrega.</h2></div><ol>
+<li class="reveal"><b>01 Consulta</b><span>Data, local, convidados e inspiração.</span></li>
+<li class="reveal"><b>02 Degustação</b><span>Sabores e recheios escolhidos consigo.</span></li>
+<li class="reveal"><b>03 Design</b><span>Esboço, flores e acabamento aprovados.</span></li>
+<li class="reveal"><b>04 Entrega</b><span>Montagem no local, pronta a fotografar.</span></li></ol></section>
+<section class="testemunhos"><figure class="reveal"><img src="https://images.pexels.com/photos/33892265/pexels-photo-33892265.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bolo branco com cascata de rosas"><blockquote>“Desde a primeira degustação até à montagem final, tudo foi fácil. O bolo estava deslumbrante — ainda melhor do que imaginámos.”</blockquote></figure>
+<figure class="reveal"><img src="https://images.pexels.com/photos/29501836/pexels-photo-29501836.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bolo de casamento com flores brancas"><blockquote>“Design elegante, sabores perfeitos, entrega impecável. Os convidados não pararam de falar do bolo.”</blockquote></figure></section>
+<section class="contacto reveal"><p class="eyebrow">Entre em contacto</p><h2>Vamos criar o seu bolo?</h2><button class="btn" onclick="abrirChat()">Falar connosco</button></section>
 </main>
-</body>
-</html>
+<footer><div class="foot-logo">FLORADA</div><nav><a href="#bolos">Bolos</a><a href="#servicos">Serviços</a><a href="#pacotes">Pacotes</a><a href="#" onclick="mostrarTexto('privacidade');return false">Privacidade</a><a href="#" onclick="mostrarTexto('termos');return false">Termos</a><a href="#" onclick="abrirAdmin();return false">Admin</a></nav><p>Bolos personalizados para casamentos e celebrações.</p></footer>
+<div class="sheet" id="sheet"><button class="fechar" onclick="fecharSheet()">✕</button><div id="sheetBody"></div></div>
+<div class="toast" id="toast"></div>
+<script src="supabase.js?v=florada6"></script><script src="app.js?v=florada6"></script></body></html>
